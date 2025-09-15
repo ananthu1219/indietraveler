@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indie Traveller</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kavoon&display=swap" rel="stylesheet">
+    <link rel="icon" href="https://static.vecteezy.com/system/resources/previews/037/833/379/non_2x/carbon-footprint-glyph-square-two-color-icon-vector.jpg">
+    <style>
+        .kavoon-regular {
+        font-family: "Kavoon", serif;
+        font-weight: 400;
+        font-style: normal;
+        }
+    </style>
+</head>
+<body>
+    <!-- nav -->
+<nav id="navbar" class="fixed w-full top-0 z-50 transition-colors duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16">
+      <!-- Logo -->
+      <div class="flex items-center">
+        <a href="#" class="text-2xl font-bold text-black"><img src="./images/logo.webp" class="w-auto h-10" alt=""></a>
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex space-x-6 items-center">
+        <a href="#destinations" class="text-black hover:text-blue-300">Destinations</a>
+        <a href="#topics" class="text-black hover:text-blue-300">Topics</a>
+        <a href="#about" class="text-black hover:text-blue-300">About</a>
+        <a href="#book" class="text-black hover:text-blue-300">The Book</a>
+        <a href="#vlog" class="text-black hover:text-blue-300">Vlog</a>
+      </div>
+
+      <!-- Mobile Hamburger -->
+      <div class="md:hidden flex items-center">
+        <button id="menu-btn" class="text-black focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="menu" class="hidden md:hidden bg-white">
+    <a href="#destinations" class="block px-4 py-2 text-black hover:bg-gray-200">Destinations</a>
+    <a href="#topics" class="block px-4 py-2 text-black hover:bg-gray-200">Topics</a>
+    <a href="#about" class="block px-4 py-2 text-black hover:bg-gray-200">About</a>
+    <a href="#book" class="block px-4 py-2 text-black hover:bg-gray-200">The Book</a>
+    <a href="#vlog" class="block px-4 py-2 text-black hover:bg-gray-200">Vlog</a>
+  </div>
+</nav>
+
+<!-- Dummy Banner for Testing -->
+<section class="h-screen bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Z3JlZW4lMjBmb3Jlc3R8ZW58MHx8MHx8fDA%3D');">
+  <div class="flex flex-col items-center justify-center h-full bg-black bg-opacity-40 text-center px-4">
+    <h1 class="text-5xl text-white font-bold">Down to Earth travel guides</h1>
+    <h1 class="text-5xl text-white font-bold mt-4">for the do-it-yourself traveller</h1>
+    <p class="mt-6 text-xl text-gray-200 max-w-2xl">
+      Your in-depth planning resource <br> for adventure travel
+    </p><br>
+    <button class="bg-yellow-500 hover:bg-yellow-600 text-black font-semibold py-2 px-6 rounded-lg shadow-md transition duration-300">
+  Subscribe for more
+</button>
+  </div>
+</section>
+
+<!-- Explore Destinations Section -->
+<section class="max-w-7xl mx-auto px-6 py-16">
+  <div class="grid md:grid-cols-3 gap-6">
+    
+    <!-- Text Block -->
+    <div class="bg-white p-8 rounded-lg flex flex-col justify-center">
+      <h2 class="text-3xl font-bold mb-4">Explore Destinations</h2>
+      <p class="text-gray-700">
+        Dig into our down-to-Earth travel guides from around the world.
+        From must-do journeys to tucked-away treasures, we’ll share
+        everything you need to know.
+      </p>
+    </div>
+
+    <!-- Image Blocks -->
+    <div class="relative overflow-hidden shadow-lg group">
+      <img src="https://picsum.photos/600/400?random=1" class="w-full h-64 object-cover transform group-hover:scale-105 transition duration-500" alt="Southeast Asia">
+      <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+        <h3 class="text-white text-4xl kavoon-regular hover:text-yellow-400">Southeast Asia</h3>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden shadow-lg group">
+      <img src="https://picsum.photos/600/400?random=2" class="w-full h-64 object-cover transform group-hover:scale-105 transition duration-500" alt="Central America">
+      <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+        <h3 class="text-white text-4xl kavoon-regular hover:text-yellow-400">Central America</h3>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden shadow-lg group">
+      <img src="https://picsum.photos/600/400?random=3" class="w-full h-64 object-cover transform group-hover:scale-105 transition duration-500" alt="Europe">
+      <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+        <h3 class="text-white text-4xl kavoon-regular hover:text-yellow-400">Europe</h3>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden shadow-lg group">
+      <img src="https://picsum.photos/600/400?random=4" class="w-full h-64 object-cover transform group-hover:scale-105 transition duration-500" alt="South America">
+      <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+        <h3 class="text-white text-4xl kavoon-regular hover:text-yellow-400">South America</h3>
+      </div>
+    </div>
+
+    <div class="relative overflow-hidden shadow-lg group">
+      <img src="https://picsum.photos/600/400?random=5" class="w-full h-64 object-cover transform group-hover:scale-105 transition duration-500" alt="Africa">
+      <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+        <h3 class="text-white text-4xl kavoon-regular hover:text-yellow-400">Africa</h3>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Trip Ideas Section -->
+<section class="max-w-5xl mx-auto px-6 py-12">
+  <div class="flex flex-col md:flex-row items-start justify-between gap-6 mb-10">
+    <!-- Left Side (Heading stacked) -->
+    <div class="flex flex-col md:w-1/3">
+      <h2 class="text-3xl font-bold">Explore</h2>
+      <h2 class="text-3xl font-bold">Trip Ideas</h2>
+    </div>
+
+    <!-- Right Side (Uniform 4 in a row pills) -->
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:w-2/3">
+      <button class="w-full h-14 bg-gray-200 hover:bg-yellow-400 text-gray-800 rounded-full shadow-md transition font-medium">
+        Backpacking Routes
+      </button>
+      <button class="w-full h-14 bg-gray-200 hover:bg-yellow-400 text-gray-800 rounded-full shadow-md transition font-medium">
+        Cheap Countries
+      </button>
+      <button class="w-full h-14 bg-gray-200 hover:bg-yellow-400 text-gray-800 rounded-full shadow-md transition font-medium">
+        Underrated Countries
+      </button>
+      <button class="w-full h-14 bg-gray-200 hover:bg-yellow-400 text-gray-800 rounded-full shadow-md transition font-medium">
+        Digital Nomading
+      </button>
+      <button class="w-full h-14 bg-gray-200 hover:bg-yellow-400 text-gray-800 rounded-full shadow-md transition font-medium">
+        Banana Pancake Trail
+      </button>
+      <button class="w-full h-14 bg-gray-200 hover:bg-yellow-400 text-gray-800 rounded-full shadow-md transition font-medium">
+        Gringo Trail
+      </button>
+      <button class="w-full h-14 bg-gray-200 hover:bg-yellow-400 text-gray-800 rounded-full shadow-md transition font-medium">
+        Solo Travel
+      </button>
+      <button class="w-full h-14 bg-gray-200 hover:bg-yellow-400 text-gray-800 rounded-full shadow-md transition font-medium">
+        Round-The-World
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Post aligned with Explore Destinations -->
+<!-- Featured Post Card -->
+<section class="max-w-7xl mx-auto px-6 py-12">
+  <div class="bg-white shadow-xl overflow-hidden flex flex-col md:flex-row hover:shadow-2xl transition-shadow duration-300">
+    
+    <!-- Image -->
+    <div class="md:w-1/2 w-full h-96 md:h-auto">
+      <img src="https://www.indietraveller.co/wp-content/uploads/2025/06/marek-thinking-1200x800.jpg" 
+           alt="Featured Post" 
+           class="w-full h-full object-cover">
+    </div>
+
+    <!-- Text Content -->
+    <div class="p-8 flex-1">
+      <h3 class="text-2xl font-bold text-yellow-500 mb-3">Featured Post</h3>
+      <h2 class="text-3xl font-bold mb-3">I’m A Travel Blogger And I’m Mad At Everything</h2>
+      <p class="text-gray-500 mb-5">— by Marek Bron</p>
+      <p class="text-gray-700 text-lg">
+        Thoughts on travel blogging in the age of AI … and how travel can bring us back to reality.
+      </p>
+      <a href="#" class="mt-4 inline-block text-yellow-500 font-semibold hover:underline">
+        Read More →
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- Blog Posts Section -->
+<section class="max-w-7xl mx-auto px-6 py-16">
+  <!-- Header with "Before You Travel" and "ALL TRAVEL TIPS" -->
+  <div class="flex justify-between items-center mb-8">
+    <h2 class="text-4xl font-bold text-gray-900">Before You Travel</h2>
+    <a href="#" class="text-teal-600 font-semibold hover:underline text-lg">ALL TRAVEL TIPS →</a>
+  </div>
+
+  <div class="grid lg:grid-cols-2 gap-12">
+    
+    <!-- Featured Article (Left Side) -->
+    <div class="space-y-6">
+      <div class="rounded-2xl overflow-hidden shadow-lg">
+        <img src="https://picsum.photos/600/400?random=20" alt="Packing Guide" class="w-full h-80 object-cover">
+      </div>
+      
+      <div class="space-y-4">
+        <h3 class="text-3xl font-bold text-gray-900 leading-tight">
+          Packing Like a Pro and Traveling Light—My Ultimate Guide
+        </h3>
+        <p class="text-gray-600 text-lg leading-relaxed">
+          Stop traveling like a mule! Pack light and be free like a bird by using these ultimate packing hacks.
+        </p>
+      </div>
+    </div>
+
+    <!-- Article Grid (Right Side) -->
+    <div class="space-y-6">
+      
+      <!-- Article 1 -->
+      <div class="flex items-center space-x-4 group cursor-pointer">
+        <div class="flex-shrink-0">
+          <div class="w-16 h-16 rounded-full overflow-hidden">
+            <img src="https://picsum.photos/100/100?random=21" alt="Cheapest Flights" class="w-full h-full object-cover">
+          </div>
+        </div>
+        <div class="flex-1">
+          <h4 class="text-xl font-bold text-gray-900 group-hover:text-teal-600 transition-colors">
+            My Ultimate Tips For Finding the Cheapest (And Best) Flights
+          </h4>
+        </div>
+      </div>
+
+      <!-- Article 2 -->
+      <div class="flex items-center space-x-4 group cursor-pointer">
+        <div class="flex-shrink-0">
+          <div class="w-16 h-16 rounded-full overflow-hidden">
+            <img src="https://picsum.photos/100/100?random=22" alt="Layovers Tips" class="w-full h-full object-cover">
+          </div>
+        </div>
+        <div class="flex-1">
+          <h4 class="text-xl font-bold text-gray-900 group-hover:text-teal-600 transition-colors">
+            How To Get 2 Trips In 1... By Cleverly Using Layovers
+          </h4>
+        </div>
+      </div>
+
+      <!-- Article 3 -->
+      <div class="flex items-center space-x-4 group cursor-pointer">
+        <div class="flex-shrink-0">
+          <div class="w-16 h-16 rounded-full overflow-hidden">
+            <img src="https://picsum.photos/100/100?random=23" alt="Travel Checklist" class="w-full h-full object-cover">
+          </div>
+        </div>
+        <div class="flex-1">
+          <h4 class="text-xl font-bold text-gray-900 group-hover:text-teal-600 transition-colors">
+            Travel Checklist: 20 Things To Always Do Before You Go
+          </h4>
+        </div>
+      </div>
+
+      <!-- Article 4 -->
+      <div class="flex items-center space-x-4 group cursor-pointer">
+        <div class="flex-shrink-0">
+          <div class="w-16 h-16 rounded-full overflow-hidden">
+            <img src="https://picsum.photos/100/100?random=24" alt="Travel Insurance" class="w-full h-full object-cover">
+          </div>
+        </div>
+        <div class="flex-1">
+          <h4 class="text-xl font-bold text-gray-900 group-hover:text-teal-600 transition-colors">
+            Why Should You Get Travel Insurance? My Honest Advice
+          </h4>
+        </div>
+      </div>
+
+      <!-- Article 5 -->
+      <div class="flex items-center space-x-4 group cursor-pointer">
+        <div class="flex-shrink-0">
+          <div class="w-16 h-16 rounded-full overflow-hidden">
+            <img src="https://picsum.photos/100/100?random=25" alt="Hostel Tips" class="w-full h-full object-cover">
+          </div>
+        </div>
+        <div class="flex-1">
+          <h4 class="text-xl font-bold text-gray-900 group-hover:text-teal-600 transition-colors">
+            How Hostels Work: The Essential Things You Need To Know
+          </h4>
+        </div>
+      </div>
+
+      <!-- Article 6 -->
+      <div class="flex items-center space-x-4 group cursor-pointer">
+        <div class="flex-shrink-0">
+          <div class="w-16 h-16 rounded-full overflow-hidden">
+            <img src="https://picsum.photos/100/100?random=26" alt="Cheap Places to Stay" class="w-full h-full object-cover">
+          </div>
+        </div>
+        <div class="flex-1">
+          <h4 class="text-xl font-bold text-gray-900 group-hover:text-teal-600 transition-colors">
+            How To Always Find Cheap (But Charming) Places To Stay
+          </h4>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Countries In-Depth Section -->
+<section class="max-w-7xl mx-auto px-6 py-16">
+  <!-- Centered Heading -->
+  <h2 class="text-4xl font-bold text-center mb-12">Countries In-Depth</h2>
+
+  <!-- Horizontal Scrollable Gallery -->
+  <div class="flex justify-center space-x-6 overflow-x-auto scrollbar-hide">
+    
+    <!-- Country 1 -->
+    <div class="w-56 relative group flex-shrink-0">
+      <img src="https://img.freepik.com/free-photo/railay-beach-krabi-andaman-sea-thailand_1258-107.jpg?semt=ais_incoming&w=740&q=80" 
+           alt="Thailand" 
+           class="w-full h-96 object-cover shadow-lg transform group-hover:scale-105 transition duration-500">
+      <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+        <h3 class="text-white text-4xl kavoon-regular hover:text-yellow-400">Thailand</h3>
+      </div>
+    </div>
+
+    <!-- Country 2 -->
+    <div class="w-56 relative group flex-shrink-0">
+      <img src="https://images.unsplash.com/photo-1531737212413-667205e1cda7?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8dmlldG5hbXxlbnwwfHwwfHx8MA%3D%3D" 
+           alt="Vietnam" 
+           class="w-full h-96 object-cover shadow-lg transform group-hover:scale-105 transition duration-500">
+      <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+        <h3 class="text-white text-4xl kavoon-regular hover:text-yellow-400">Vietnam</h3>
+      </div>
+    </div>
+
+    <!-- Country 3 -->
+    <div class="w-56 relative group flex-shrink-0">
+      <img src="https://images.unsplash.com/photo-1568402102990-bc541580b59f?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bWV4aWNvfGVufDB8fDB8fHww" 
+           alt="Mexico" 
+           class="w-full h-96 object-cover shadow-lg transform group-hover:scale-105 transition duration-500">
+      <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+        <h3 class="text-white text-4xl kavoon-regular hover:text-yellow-400">Mexico</h3>
+      </div>
+    </div>
+
+    <!-- Country 4 -->
+    <div class="w-56 relative group flex-shrink-0">
+      <img src="https://images.unsplash.com/photo-1560242374-ca6dd3434522?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Y29sb21iaWF8ZW58MHx8MHx8fDA%3D" 
+           alt="Colombia" 
+           class="w-full h-96 object-cover shadow-lg transform group-hover:scale-105 transition duration-500">
+      <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+        <h3 class="text-white text-4xl kavoon-regular hover:text-yellow-400">Colombia</h3>
+      </div>
+    </div>
+
+    <!-- Country 5 -->
+    <div class="w-56 relative group flex-shrink-0">
+      <img src="https://images.pexels.com/photos/1643130/pexels-photo-1643130.jpeg?cs=srgb&dl=pexels-aronvisuals-1643130.jpg&fm=jpg" 
+           alt="Indonesia" 
+           class="w-full h-96 object-cover shadow-lg transform group-hover:scale-105 transition duration-500">
+      <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+        <h3 class="text-white text-4xl kavoon-regular hover:text-yellow-400">Indonesia</h3>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- Footer -->
+<footer class="bg-gray-900 text-gray-200 py-16">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10">
+
+    <!-- Plan Your Trip -->
+    <div>
+      <h3 class="text-xl font-bold mb-4 text-white">Plan Your Trip</h3>
+      <ul class="space-y-2">
+        <li><a href="#" class="hover:text-yellow-400">All Travel Tips</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Pre-Travel Checklist</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Essential Resources</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Best Travel Insurance</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Find Cheap Flights</a></li>
+        <li><a href="#" class="hover:text-yellow-400">How To Find Hotels</a></li>
+        <li><a href="#" class="hover:text-yellow-400">How To Pack</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Working Remotely</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Sustainable Travel</a></li>
+      </ul>
+    </div>
+
+    <!-- Destinations -->
+    <div>
+      <h3 class="text-xl font-bold mb-4 text-white">Destinations</h3>
+      <ul class="space-y-2">
+        <li><a href="#" class="hover:text-yellow-400">All Countries</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Thailand</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Vietnam</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Laos</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Mexico</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Colombia</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Indonesia</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Peru</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Morocco</a></li>
+      </ul>
+    </div>
+
+    <!-- About -->
+    <div>
+      <h3 class="text-xl font-bold mb-4 text-white">About</h3>
+      <ul class="space-y-2">
+        <li><a href="#" class="hover:text-yellow-400">About Us</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Editorial Policies & Disclosure</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Contact</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Write For Us</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Work With Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Social & Book CTA -->
+    <div>
+      <h3 class="text-xl font-bold mb-4 text-white">Social</h3>
+      <ul class="flex space-x-4 mb-6">
+        <li><a href="#" class="hover:text-yellow-400">YouTube</a></li>
+        <li><a href="#" class="hover:text-yellow-400">Instagram</a></li>
+      </ul>
+
+      <div class="bg-gray-800 p-4 rounded-lg">
+        <h4 class="text-lg font-semibold mb-2">Get Marek's Book</h4>
+        <p class="text-gray-300 mb-4 text-sm">Travel with confidence! Pack, prepare & plan with my 336-page guide</p>
+        <a href="#" class="inline-block bg-yellow-400 text-black font-bold px-4 py-2 rounded-full hover:bg-yellow-500 transition">Free Chapter</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="mt-12 border-t border-gray-700 pt-6 text-center text-gray-500 text-sm">
+    <img src="https://www.indietraveller.co/wp-content/uploads/2025/05/indie-traveller-logo-white-footprints-medium.png" alt="Indie Traveller Logo" class="mx-auto mb-2 w-32">
+    © 2012 - 2025 Indie Traveller · Published by Brontosaurus OU · <a href="#" class="hover:text-yellow-400">Privacy Policy</a>
+  </div>
+</footer>
+
+
+
+
+
+<script>
+  // Mobile menu toggle
+  const btn = document.getElementById("menu-btn");
+  const menu = document.getElementById("menu");
+  btn.addEventListener("click", () => {
+    menu.classList.toggle("hidden");
+  });
+</script>
+<script>
+  const navbar = document.getElementById('navbar');
+  const heroSection = document.querySelector('section');
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > heroSection.offsetHeight - 80) { 
+      navbar.classList.add('bg-white', 'shadow-md');
+      navbar.classList.remove('bg-transparent');
+    } else {
+      navbar.classList.remove('bg-white', 'shadow-md');
+      navbar.classList.add('bg-transparent');
+    }
+  });
+</script>
+</body>
+</html>
